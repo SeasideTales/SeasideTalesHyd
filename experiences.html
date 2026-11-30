@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Seaside Tales – Experiences</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    
+    <style>
+        /* --- LIGHTBOX (FULL SCREEN IMAGE) --- */
+        .lightbox {
+            display: none;
+            position: fixed;
+            z-index: 10000;
+            padding-top: 50px;
+            left: 0;
+            top: 0;
+            width: 100%;
+            height: 100%;
+            background-color: rgba(0, 0, 0, 0.9);
+        }
+        .lightbox-content {
+            margin: auto;
+            display: block;
+            width: 80%;
+            max-width: 900px;
+            max-height: 80vh;
+            object-fit: contain;
+            border-radius: 5px;
+            animation: zoom 0.3s;
+        }
+        .close-btn {
+            position: absolute;
+            top: 15px;
+            right: 35px;
+            color: #f1f1f1;
+            font-size: 40px;
+            font-weight: bold;
+            cursor: pointer;
+        }
+        @keyframes zoom {
+            from {transform:scale(0)} 
+            to {transform:scale(1)}
+        }
+        .carousel-slide img { cursor: zoom-in; }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="navbar">
+            <div class="logo-container">
+                <div class="logo-icon"><i class="fas fa-umbrella-beach"></i></div>
+                <h1 class="logo-text">Seaside Tales</h1>
+            </div>
+            <div class="hamburger" onclick="toggleMenu()">
+                <i class="fas fa-bars"></i>
+            </div>
+            <nav>
+                <ul class="nav-links" id="navLinks">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="experiences.html">Experiences</a></li>
+                    <li><a href="occasions.html">Occasions</a></li>
+                    <li><a href="about.html">About</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <div class="section">
+        <h2>Our Private Celebration Setups
+        (Customisation available)</h2>
+    </div>
+      <div class="card-grid">
+
+        <div class="card" id="candle" data-category="anniversary proposal date">
+            <div class="carousel-container" id="candle-carousel">
+                <div class="carousel-track">
+                    <div class="carousel-slide"><img src="images/candle1.jpg" alt="candle 1"></div>
+                    <div class="carousel-slide"><img src="images/candle2.jpg" alt="candle 2"></div>
+                </div>
+                <button class="carousel-btn prev-btn" onclick="moveSlide(-1, 'candle-carousel')">&#10094;</button>
+                <button class="carousel-btn next-btn" onclick="moveSlide(1, 'candle-carousel')">&#10095;</button>
+            </div>
+            <div class="card-content">
+                <h3>🕯️ Candle Light Experience</h3>
+                <div class="card-meta">
+<span>❤️ Couple</span>
+<span>⏰ 2 Hours</span>
+</div>
+                <p>Romantic candle light Experience on shore with roses and private ambience.</p>
+                <div class="card-price">₹2,999
+                    <a href="javascript:void(0)" class="btn-small" onclick="sendToWhatsApp('Candle light', '₹2,999')">Book Now</a>
+                </div>
+            </div>
+        </div>
+<div class="card" id="rose-walkway" data-category="anniversary proposal date">
+
+<div class="carousel-container" id="rose-carousel">
+<div class="carousel-track">
+<div class="carousel-slide">
+<img src="images/rose-walkway1.jpg" alt="rose 1">
+</div>
+<div class="carousel-slide">
+<img src="images/rose-walkway2.jpg" alt="rose 2">
+</div>
+<div class="carousel-slide">
+<img src="images/rose-walkway3.jpg" alt="rose 3">
+</div>
+<div class="carousel-slide">
+<img src="images/rose-walkway4.jpg" alt="rose 4">
+</div>
+<div class="carousel-slide">
+<img src="images/rose-walkway5.jpg" alt="rose 5">
+</div>
+<div class="carousel-slide">
+<video controls muted>
+<source src="images/rose-walkway-video.mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+</div>
+</div>
+
+<button class="carousel-btn prev-btn" onclick="moveSlide(-1)">&#10094;</button>
+<button class="carousel-btn next-btn" onclick="moveSlide(1)">&#10095;</button>
+</div>
+<div class="card-content">
+<h3>🌸 Crimson Rose Walkway</h3>
+<div class="card-meta">
+<span>❤️ Couple</span>
+<span>⏰ 2 Hours</span>
+</div>
+<p>Floral pathway entry with seating and elegant arrangement.</p>
+<div class="card-price">
+₹2,999
+<a href="javascript:void(0)"
+class="btn-small"
+onclick="sendToWhatsApp('Crimson Rose walkway', '₹2,999')">
+Book Now
+</a>
+</div>
+</div>
+</div>
+
+
+<div class="card" id="proposal" data-category="anniversary proposal date">
+
+<div class="carousel-container" id="propose-carousel">
+<div class="carousel-track">
+<div class="carousel-slide">
+<img src="images/proposals1.jpg" alt="propose 1">
+</div>
+<div class="carousel-slide">
+<img src="images/proposals2.jpg" alt="propose 2">
+</div>
+<div class="carousel-slide">
+<img src="images/proposals3.jpg" alt="propose 3">
+</div>
+<div class="carousel-slide">
+<img src="images/proposals4.jpg" alt="propose 4">
+</div>
+<div class="carousel-slide">
+<img src="images/proposals5.jpg" alt="propose 5">
+</div>
+<div class="carousel-slide">
+<video controls muted>
+<source src="images/proposals-video.mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+</div>
+</div>
+
+<button class="carousel-btn prev-btn" onclick="moveSlide(-1)">&#10094;</button>
+<button class="carousel-btn next-btn" onclick="moveSlide(1)">&#10095;</button>
+</div>
+<div class="card-content">
+<h3>Proposals Package</h3>
+<div class="card-meta">
+<span>❤️ Couple</span>
+<span>⏰ 2 Hours</span>
+</div>
+<p>Perfect moment to pop the question with our romantic Sea-Shore setup including rose petals and bouquets.</p>
+<div class="card-price">
+₹2,999
+<a href="javascript:void(0)"
+class="btn-small"
+onclick="sendToWhatsApp('Proposal', '₹2,999')">
+Book Now
+</a>
+</div>
+</div>
+</div>
+
+
+
+<div class="card" id="picnic" data-category="birthday farewell moments">
+
+<div class="carousel-container" id="picnic-carousel">
+<div class="carousel-track">
+<div class="carousel-slide">
+<img src="images/picnic1.jpg" alt="picnic 1">
+</div>
+<div class="carousel-slide">
+<img src="images/picnic2.jpg" alt="picnic 2">
+</div>
+<div class="carousel-slide">
+<img src="images/picnic3.jpg" alt="picnic 3">
+</div>
+<div class="carousel-slide">
+<img src="images/picnic4.jpg" alt="picnic 4">
+</div>
+<div class="carousel-slide">
+<img src="images/picnic5.jpg" alt="picnic 5">
+</div>
+<div class="carousel-slide">
+<video controls muted>
+<source src="images/picnic-video.mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+</div>
+</div>
+
+<button class="carousel-btn prev-btn" onclick="moveSlide(-1)">&#10094;</button>
+<button class="carousel-btn next-btn" onclick="moveSlide(1)">&#10095;</button>
+</div>
+<div class="card-content">
+<h3>Sea-Shore Picnic</h3>
+<div class="card-meta">
+<span>👥 Max 10 People</span>
+
+<span>⏰ 2 Hours</span>
+</div>
+<p>Casual and calming picnic setup with comfortable Sea-Shore seating.</p>
+<div class="card-price">
+₹2,499
+<a href="javascript:void(0)"
+class="btn-small"
+onclick="sendToWhatsApp('Sea-Shore Picnic', '₹2,999')">
+Book Now
+</a>
+</div>
+</div>
+</div>
+
+<div class="card" id="canopy"  data-category="birthday farewell moments bride mom groom">
+
+<div class="carousel-container" id="canopy-carousel">
+<div class="carousel-track">
+<div class="carousel-slide">
+<img src="images/canopy1.jpg" alt="canopy 1">
+</div>
+<div class="carousel-slide">
+<img src="images/canopy2.jpg" alt="canopy 2">
+</div>
+<div class="carousel-slide">
+<img src="images/canopy3.jpg" alt="canopy 3">
+</div>
+<div class="carousel-slide">
+<img src="images/canopy4.jpg" alt="canopy 4">
+</div>
+<div class="carousel-slide">
+<img src="images/canopy5.jpg" alt="canopy 5">
+</div>
+<div class="carousel-slide">
+<video controls muted>
+<source src="images/canopy-video.mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+
+</div>
+
+</div>
+
+<button class="carousel-btn prev-btn" onclick="moveSlide(-1)">&#10094;</button>
+<button class="carousel-btn next-btn" onclick="moveSlide(1)">&#10095;</button>
+</div>
+<div class="card-content">
+<h3>Canopy party</h3>
+<div class="card-meta">
+<span>👥 Max 10 People</span>
+<span>⏰ 2 Hours</span>
+</div>
+<p>Special Sea-Shore setup for a special person</p>
+<div class="card-price">
+₹2,899
+<a href="javascript:void(0)"
+class="btn-small"
+onclick="sendToWhatsApp('Canopy Party', '₹2,999')">
+Book Now
+</a>
+</div>
+</div>
+</div>
+
+<div class="card" id="luau"  data-category="birthday farewell moments">
+
+<div class="carousel-container" id="luau-carousel">
+<div class="carousel-track">
+<div class="carousel-slide">
+<img src="images/luau1.jpg" alt="luau 1">
+</div>
+<div class="carousel-slide">
+<img src="images/luau5.jpg" alt="luau 5">
+</div>
+
+</div>
+
+<button class="carousel-btn prev-btn" onclick="moveSlide(-1)">&#10094;</button>
+<button class="carousel-btn next-btn" onclick="moveSlide(1)">&#10095;</button>
+</div>
+<div class="card-content">
+<h3>luau party</h3>
+<div class="card-meta">
+<span>👥 Max 10 People</span>
+<span>⏰ 2 Hours</span>
+</div>
+<p>Tropical Hawaiin-themed celebration with props.</p>
+<div class="card-price">
+₹2,499
+<a href="javascript:void(0)"
+class="btn-small"
+onclick="sendToWhatsApp('Luau Party', '₹2,999')">
+Book Now
+</a>
+</div>
+</div>
+</div>
+
+
+<div class="card" id="movie"  data-category="birthday moments movie mom bride groom farewell">
+
+<div class="carousel-container" id="movie-carousel">
+<div class="carousel-track">
+<div class="carousel-slide">
+<img src="images/movie1.jpg" alt="movie 1">
+</div>
+<div class="carousel-slide">
+<img src="images/movie2.jpg" alt="movie 2">
+</div>
+<div class="carousel-slide">
+<img src="images/movie3.jpg" alt="movie 3">
+</div>
+<div class="carousel-slide">
+<img src="images/movie4.jpg" alt="movie 4">
+</div>
+<div class="carousel-slide">
+<img src="images/movie5.jpg" alt="movie 5">
+</div>
+<div class="carousel-slide">
+<video controls muted>
+<source src="images/movie-video.mp4" type="video/mp4">
+Your browser does not support the video tag.
+</video>
+</div>
+</div>
+
+<button class="carousel-btn prev-btn" onclick="moveSlide(-1)">&#10094;</button>
+<button class="carousel-btn next-btn" onclick="moveSlide(1)">&#10095;</button>
+</div>
+<div class="card-content">
+<h3>Sea-Shore Theatre</h3>
+<div class="card-meta">
+<span>👥 Max 10 People</span>
+<span>⭐ Premium</span>
+</div>
+<p>Beachside movie setup with comfortable seating and projector suited for watching movies or projecting memories</p>
+<div class="card-price">
+₹2,899
+<a href="javascript:void(0)"
+class="btn-small"
+onclick="sendToWhatsApp('Sea-Shore Theatre', '₹2,999')">
+Book Now
+</a>
+</div>
+</div>
+</div>
+
+
+
+<div class="card" id="mermaid" data-category="mermaid">
+
+<div class="carousel-container" id="birthday-carousel">
+<div class="carousel-track">
+<div class="carousel-slide">
+<img src="images/mermaid1.jpg" alt="mermaid 1">
+</div>
+<div class="carousel-slide">
+<img src="images/mermaid5.jpg" alt="mermaid 5">
+</div>
+</div>
+
+<button class="carousel-btn prev-btn" onclick="moveSlide(-1)">&#10094;</button>
+<button class="carousel-btn next-btn" onclick="moveSlide(1)">&#10095;</button>
+</div>
+<div class="card-content">
+<h3>Mermaid Costume Experience</h3>
+<div class="card-meta">
+<span>👥 Max 10 People</span>
+<span>⭐ Premium</span>
+</div>
+<p>Magical mermaid-themed photo session with costumes and props</p>
+<div class="card-price">
+₹3,999
+<a href="javascript:void(0)"
+class="btn-small"
+onclick="sendToWhatsApp('Mermaid costume', '₹2,999')">
+Book Now
+</a>
+</div>
+</div>
+</div>
+        </div>
+
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="close-btn">&times;</span>
+        <img class="lightbox-content" id="lightbox-img">
+    </div>
+
+    <a href="https://wa.me/917396867147" class="whatsapp-float" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <script>
+        // --- UI LOGIC ---
+        function toggleMenu() {
+            document.getElementById('navLinks').classList.toggle('active');
+        }
+
+        // --- WHATSAPP BOOKING ---
+        function sendToWhatsApp(setupName, price) {
+            const savedDate = sessionStorage.getItem('temp_date') || "Not specified";
+            const savedOccasion = sessionStorage.getItem('temp_occasion') || "Special Event";
+            const myNumber = "917396867147";
+
+            // Replace your existing message block with this:
+const message = `*NEW BOOKING REQUEST* 🌊🐚%0A%0A` +
+                `*Customer Interest:* I’d like to reserve a private beach themed experience! ✨%0A%0A` +
+                `━━━━━━━━━━━━━━━%0A` +
+                `🏝️ *Setup:* **${setupName}**%0A` +
+                `🎈 *Occasion:* ${savedOccasion}%0A` +
+                `📅 *Date:* ${savedDate}%0A` +
+                `💰 *Total:* ${price}%0A` +
+                `━━━━━━━━━━━━━━━%0A%0A` +
+                `*Hi Seaside Tales,* please confirm if this slot is available so I can finalize my booking. 🥂✨`;
+
+            window.open(`https://wa.me/${myNumber}?text=${message}`, '_blank');
+        }
+
+        // --- CAROUSEL SLIDER ---
+        let slideIndices = {};
+        function moveSlide(direction, carouselId) {
+            if (!slideIndices[carouselId]) slideIndices[carouselId] = 0;
+            const container = document.getElementById(carouselId);
+            const track = container.querySelector('.carousel-track');
+            const slides = track.querySelectorAll('.carousel-slide');
+            
+            slideIndices[carouselId] = (slideIndices[carouselId] + direction + slides.length) % slides.length;
+            track.style.transform = `translateX(-${slideIndices[carouselId] * 100}%)`;
+        }
+
+        // --- FILTERING & LIGHTBOX ---
+        document.addEventListener('DOMContentLoaded', function() {
+            // Filtering
+            const urlParams = new URLSearchParams(window.location.search);
+            const selectedType = urlParams.get('type');
+            if (selectedType) {
+                const typeLower = selectedType.toLowerCase();
+                document.querySelectorAll('.card[data-category]').forEach(card => {
+                    const categories = card.getAttribute('data-category').toLowerCase().split(' ');
+                    card.style.display = categories.includes(typeLower) ? "block" : "none";
+                });
+            }
+
+            // Lightbox
+            const lightbox = document.getElementById('lightbox');
+            const lightboxImg = document.getElementById('lightbox-img');
+            document.querySelectorAll('.carousel-slide img').forEach(img => {
+                img.addEventListener('click', () => {
+                    lightbox.style.display = "block";
+                    lightboxImg.src = img.src;
+                });
+            });
+        });
+
+        function closeLightbox() {
+            document.getElementById('lightbox').style.display = "none";
+        }
+    </script>
+    <a href="https://www.instagram.com/sea.side_tales/"
+   class="instagram-float"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Follow Seaside Tales on Instagram">
+    <i class="fab fa-instagram"></i>
+</a>
+</body>
+</html>

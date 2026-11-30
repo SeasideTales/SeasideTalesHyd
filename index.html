@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seaside Tales – Home</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="navbar">
+      <div class="logo-container">
+        <div class="logo-icon">
+          <i class="fas fa-umbrella-beach"></i>
+        </div>
+        <h1 class="logo-text">Seaside Tales</h1>
+      </div>
+      
+      <div class="hamburger" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+      </div>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="experiences.html">Experiences</a></li>
+          <li><a href="occasions.html">Occasions</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <section class="hero">
+    <p class="hero-overlay"></div>
+    <div class="hero-content">
+        <h1 class="hero-glow">
+    <span>Hyderabad’s</span>
+    <span>First</span>
+    <span>Sea-Shore</span>
+    <span>Experience</span>
+</h1>
+      
+      <h2>Create Memories by the sand</h2>
+      
+      <a href="experiences.html" class="btn-primary">Explore Experiences</a>
+
+      <div class="booking-widget">
+    <input 
+        type="text" 
+        id="dreamDate" 
+        class="date-picker" 
+        placeholder="Select your dream date" 
+        onfocus="(this.type='date')" 
+        onblur="if(!this.value)this.type='text'">
+        <a class="book-btn" href="occasions.html" class="btn-book">✨ Book Now ✨</a>
+        
+        
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <h2>Why Seaside Tales?</h2>
+    <p>We don't just create décor – we create experiences you'll remember forever.</p>
+    <br>
+    <ul style="display: inline-block; text-align: left; line-height: 2;">
+      <li>🌊 Sea-Shore themed private celebrations</li>
+      <li>💑 Perfect for couples & small groups</li>
+      <li>🎥 Movie nights & luxury setups</li>
+      <li>📸 Instagram-worthy decor</li>
+      <li>🕯️ 100% privacy guaranteed</li>
+    </ul>
+  </section>
+
+  <section class="section" style="background-color: #f9f9f9;">
+    <h2>Ready to plan something special?</h2>
+    <p>📞 +91 7396867147</p>
+    <p>📧 seasidetaleshyd@gmail.com</p>
+    <p>💓Insta ID : sea.side_tales</p>
+    <p>📍 Shop No.239, Pillar no.1640, White House Shopping Mall, LB Nagar, Hyderabad, Telangana</p>
+  </section>
+
+  <a href="https://wa.me/+91 7396867147" class="whatsapp-float">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script>
+    function toggleMenu() {
+      const nav = document.getElementById('navLinks');
+      nav.classList.toggle('active');
+    }
+  </script>
+<a href="https://wa.me/+917396867147?text=Hi%20Seaside%20Tales,%20I%20am%20interested%20in%20booking%20an%20experience!" 
+   class="whatsapp-float" 
+   target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const bookBtn = document.querySelector('.btn-book');
+        const dateInput = document.getElementById('dreamDate');
+
+        // Only add the listener if the button actually exists on this page
+        if (bookBtn) {
+            bookBtn.addEventListener('click', function() {
+                const dateValue = dateInput.value;
+                if (!dateValue) {
+                    alert("Please select a date first! 🐚");
+                    return;
+                }
+                sessionStorage.setItem('temp_date', dateValue);
+                window.location.href = 'occasions.html';
+            });
+        }
+    });
+</script>
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const dateInput = document.getElementById('dreamDate');
+        const bookBtn = document.querySelector('.book-btn');
+
+        // --- 1. DISABLE PREVIOUS DATES ---
+        // Get today's date in YYYY-MM-DD format
+        const today = new Date().toISOString().split('T')[0];
+        // Set the 'min' attribute of the date picker to today
+        if (dateInput) {
+            dateInput.setAttribute('min', today);
+        }
+
+        // --- 2. VALIDATION ON CLICK ---
+        if (bookBtn) {
+            bookBtn.addEventListener('click', function(e) {
+                const selectedDate = dateInput.value;
+
+                // If date is empty, show alert and STOP the redirect
+                if (!selectedDate) {
+                    alert("Please select a date for your celebration first! 🌊");
+                    e.preventDefault(); // Stops the button action
+                    return false;
+                }
+
+                // If date is selected, save it and proceed
+                sessionStorage.setItem('temp_date', selectedDate);
+                window.location.href = 'occasions.html';
+            });
+        }
+    });
+
+    // Mobile Menu Toggle
+    function toggleMenu() {
+        document.getElementById('navLinks').classList.toggle('active');
+    }
+</script>
+<a href="https://www.instagram.com/sea.side_tales/"
+   class="instagram-float"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Follow Seaside Tales on Instagram">
+    <i class="fab fa-instagram"></i>
+</a>
+</body>
+</html>

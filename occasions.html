@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seaside Tales – Occasions</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="navbar">
+      <div class="logo-container">
+        <div class="logo-icon">
+          <i class="fas fa-umbrella-beach"></i>
+        </div>
+        <h1 class="logo-text">Seaside Tales</h1>
+      </div>
+      
+      <div class="hamburger" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+      </div>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="experiences.html">Experiences</a></li>
+          <li><a href="occasions.html">Occasions</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="section">
+    <h2>Celebrate Every Moment
+    (Customisation available)</h2>
+    <p style="margin-bottom: 2rem;">Click on an occasion to view the perfect setup</p>
+    <p>We have the perfect setup for every milestone in your life.</p>
+  </div>
+
+  <div class="occasion-grid">
+    <a href="experiences.html?type=birthday" class="occasion-card"onclick="saveOccasion('birthday')">
+     <i  style="margin-right:10px;"></i>🎂 Birthday </a>
+     <a href="experiences.html?type=anniversary" class="occasion-card"onclick="saveOccasion('Anniversary')">
+     <i  style="margin-right:10px;"></i>💖 Anniversary</a>
+    <a href="experiences.html?type=date" class="occasion-card"onclick="saveOccasion('date')">
+     <i  style="margin-right:10px;"></i>👩‍❤️‍👨 Couple Date</a>
+     <a href="experiences.html?type=proposal" class="occasion-card"onclick="saveOccasion('proposal')">
+     <i  style="margin-right:10px;"></i>💍 Proposals</a>
+    <a href="experiences.html?type=mom" class="occasion-card"onclick="saveOccasion('mom-to-be')">
+     <i  style="margin-right:10px;"></i>👶 Mom-to-Be/Baby shower</a>
+     <a href="experiences.html?type=bride" class="occasion-card"onclick="saveOccasion('Bride-to-be')">
+     <i  style="margin-right:10px;"></i>👰 Bride-to-Be</a>
+      <a href="experiences.html?type=groom" class="occasion-card"onclick="saveOccasion('Groom-to-be')">
+     <i  style="margin-right:10px;"></i>🤵🏻‍ Groom-to-Be</a>
+    <a href="experiences.html?type=farewell" class="occasion-card"onclick="saveOccasion('Farewell party')">
+     <i  style="margin-right:10px;"></i>🤝 Farewell party</a>
+    <a href="experiences.html?type=moments" class="occasion-card"onclick="saveOccasion('Happy moments')">
+     <i  style="margin-right:10px;"></i>👯‍♀️ Happy moments(Promotion,
+      New Job,New Home,etc)</a>
+     <a href="experiences.html?type=birthday" class="occasion-card"onclick="saveOccasion('Sea Shore Theatre')">
+     <i  style="margin-right:10px;"></i>🎥 Sea Shore Theatre</a>
+     
+    <a href="experiences.html?type=mermaid" class="occasion-card"onclick="saveOccasion('Mermaid Costume')">
+     <i  style="margin-right:10px;"></i>🧜 Mermaid Photoshoot</a>
+  </div>
+
+  <a href="https://wa.me/917396867147" class="whatsapp-float">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navLinks').classList.toggle('active');
+    }
+  </script>
+<script>
+    function saveOccasion(name) {
+        sessionStorage.setItem('temp_occasion', name);
+    }
+</script>
+<a href="https://www.instagram.com/sea.side_tales/"
+   class="instagram-float"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Follow Seaside Tales on Instagram">
+    <i class="fab fa-instagram"></i>
+</a>
+</body>
+</html>

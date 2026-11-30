@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Seaside Tales – About Us</title>
+  
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+  <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Playfair+Display:wght@400;700&family=Open+Sans:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <header>
+    <div class="navbar">
+      <div class="logo-container">
+        <div class="logo-icon">
+          <i class="fas fa-umbrella-beach"></i>
+        </div>
+        <h1 class="logo-text">Seaside Tales</h1>
+      </div>
+      
+      <div class="hamburger" onclick="toggleMenu()">
+        <i class="fas fa-bars"></i>
+      </div>
+
+      <nav>
+        <ul class="nav-links" id="navLinks">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="experiences.html">Experiences</a></li>
+          <li><a href="occasions.html">Occasions</a></li>
+          <li><a href="about.html">About</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <div class="section">
+    <div class="about-content">
+      <h2>Step into a Serene Sea-Shore Inspired Escape</h2>
+      <p>
+        soft sand textures, flowing drapes, and warm lights come together to create unforgettable moments. Our private setups are designed for couples, families, and small groups who want a luxury experience with complete privacy.
+      </p>
+      <br>
+      <p>
+        Whether it’s a romantic date, a birthday celebration, or a special surprise, we transform ordinary evenings into magical memories.
+      </p>
+      
+      <blockquote>
+        "Seaside Tales started as a dream to bring calm ocean vibes into everyday homes — without travel, crowds, or cost."
+      </blockquote>
+      
+      <h3>Contact Us</h3>
+      <p>📞 +91 7396867147</p>
+      <p>📧 seasidetaleshyd@gmail.com</p>
+    </div>
+  </div>
+
+  <a href="https://wa.me/+917396867147" class="whatsapp-float">
+    <i class="fab fa-whatsapp"></i>
+  </a>
+
+  <script>
+    function toggleMenu() {
+      document.getElementById('navLinks').classList.toggle('active');
+    }
+  </script>
+<a href="https://wa.me/+917396867147?text=Hi%20Seaside%20Tales,%20I%20am%20interested%20in%20booking%20an%20experience!" 
+   class="whatsapp-float" 
+   target="_blank">
+    <i class="fab fa-whatsapp"></i>
+</a>
+<a href="https://www.instagram.com/sea.side_tales/"
+   class="instagram-float"
+   target="_blank"
+   rel="noopener noreferrer"
+   aria-label="Follow Seaside Tales on Instagram">
+    <i class="fab fa-instagram"></i>
+</a>
+</body>
+</html>
